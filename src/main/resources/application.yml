@@ -1,0 +1,12 @@
+server:
+  port: 8080
+
+logging:
+  level:
+    com.betting.platform: DEBUG
+    org.springframework.web: DEBUG
+  pattern:
+    console: '%d{yyyy-MM-dd HH:mm:ss} - %msg%n'
+spring:
+  application:
+    name: feed-normalization-service
